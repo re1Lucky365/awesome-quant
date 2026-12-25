@@ -1,3 +1,4 @@
+evansrobert517@gmail.com
 47501Subject: Formal Account & Repository Ownership Reclaim Request — @re1Lucky365, @adpsnake7-beep, @adpbetty
 
 Date: December 23, 2026
